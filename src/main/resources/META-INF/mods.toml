@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ironium"
+version="0.1.0-alpha.1"
+displayName="Ironium"
+displayTest="IGNORE_ALL_VERSION"
+authors="ALeshik"
+description='''Ironium is an experimental client-side performance project for Minecraft Forge 26.3.
+This first preview contains the custom settings UI prototype. Rendering optimizations are not active yet.'''
+
+[[dependencies.ironium]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66.1.9,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.ironium]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="CLIENT"
